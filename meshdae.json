@@ -1,0 +1,54 @@
+{
+    "name": "meshdae",
+    "version": "1.0.0",
+    "description": "COLLADA reader",
+    "filters": [
+        "daedmx"
+    ],
+    "help": "This filter reads the 3D models of COLLADA files and passes them on to mesh3d, which draws them as a picture or as an interactive scene.",
+    "support": [
+        "image"
+    ],
+    "sources": "https://github.com/Bevara/meshdae",
+    "projects": [
+        "gpac"
+    ],
+    "filter_source": {
+        "daedmx": "dmx_dae.c"
+    },
+    "extension": {
+        "dae": "img"
+    },
+    "dependencies": {
+        "bevara:mesh3d": "^1.7.0"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
+        "mm_solver_minimal_1.0.9",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.10",
+        "mm_solver_1.0.11",
+        "mm_solver_1.0.14",
+        "mm_solver_1.0.15",
+        "mm_solver_1.0.17",
+        "mm_solver_1.0.18",
+        "mm_solver_1.0.19"
+    ],
+    "patents": {
+        "status": "royalty-free",
+        "note": "COLLADA is an open standard of the Khronos Group, also ISO/PAS 17506",
+        "checked": "2026-12-27"
+    },
+    "Format": [
+        "COLLADA"
+    ]
+}
